@@ -4,7 +4,7 @@
     <img src="https://www.gitskins.com/api/section/aqua-tank?username=motheeswaran-k&mode=dark&v=2026-11-11" width="100%" alt="Motheeswaran-K's repositories as an aquarium" />
   </picture>
 </a><p align="center">
-  <strong>AI Engineer • Data Engineer • Data Analyst</strong><br>
+  <strong>AI Engineer</strong><br>
   Building my skills in Python, AI, and data-driven solutions.
 </p><sub align="center">Every fish represents one of my repositories; larger fish have more stars.</sub>
 About Me
